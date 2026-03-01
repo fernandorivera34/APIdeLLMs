@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "wvpX+THX4P6dypzNRxNtMis/RNM8ayHq4ojLrwqicDLWuImGOGeT9QJ9Xu61hhiZnmbIBCXV9NFK0StZvu/gNQ==",
+  "success": true,
+  "projectFilePath": "/home/asterki/Downloads/FernandoRivera20251900154/FernandoRivera20251900154.csproj",
+  "expectedPackageFiles": [
+    "/home/asterki/.nuget/packages/microsoft.aspnetcore.openapi/8.0.24/microsoft.aspnetcore.openapi.8.0.24.nupkg.sha512",
+    "/home/asterki/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "/home/asterki/.nuget/packages/microsoft.openapi/1.6.14/microsoft.openapi.1.6.14.nupkg.sha512",
+    "/home/asterki/.nuget/packages/swashbuckle.aspnetcore/6.6.2/swashbuckle.aspnetcore.6.6.2.nupkg.sha512",
+    "/home/asterki/.nuget/packages/swashbuckle.aspnetcore.swagger/6.6.2/swashbuckle.aspnetcore.swagger.6.6.2.nupkg.sha512",
+    "/home/asterki/.nuget/packages/swashbuckle.aspnetcore.swaggergen/6.6.2/swashbuckle.aspnetcore.swaggergen.6.6.2.nupkg.sha512",
+    "/home/asterki/.nuget/packages/swashbuckle.aspnetcore.swaggerui/6.6.2/swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512"
+  ],
+  "logs": []
+}
